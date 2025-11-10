@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sync-config
+  namespace: production
+  labels:
+    app: sync-server
+    component: config
+data:
+  # Sync Configuration (from your .env file)
+  sync-enabled-collections: "automessages,cities,containers,items,notifications,orders,pickups,products,supportcategories,tickets,transfers,users,purges,adminpayments"
+  sync-batch-size: "1000"
+  sync-max-retries: "3"
+  sync-retry-delay-ms: "5000"
+  sync-interval-hours: "24"
+  sync-days-to-sync: "1"
+  
+  # Logging Configuration
+  log-level: "info"
+  
+  # Cron Configuration
+  enable-cron: "true"
+  cron-schedule: "0 */6 * * *"

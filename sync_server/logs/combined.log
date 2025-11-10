@@ -1,0 +1,370 @@
+{"timestamp":"2025-07-13T18:02:21.032Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:02:21.034Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:02:21.034Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["cities"]}
+{"timestamp":"2025-07-13T18:02:51.053Z","level":"error","message":"Failed to connect to MongoDB: Server selection timed out after 30000 ms","service":"sync-service","errorLabelSet":{},"reason":{"type":"ReplicaSetNoPrimary","servers":{},"stale":false,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"setName":"rs0","maxElectionId":null,"maxSetVersion":null,"commonWireVersion":0,"logicalSessionTimeoutMinutes":null},"stack":"MongoServerSelectionError: Server selection timed out after 30000 ms\n    at Topology.selectServer (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:634:30)\n    at runNextTicks (node:internal/process/task_queues:60:5)\n    at listOnTimeout (node:internal/timers:538:9)\n    at processTimers (node:internal/timers:512:7)\n    at async Topology._connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:468:22)\n    at async Topology.connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:405:7)\n    at async topologyConnect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:638:9)\n    at async MongoClient._connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:650:7)\n    at async MongoClient.connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:562:7)\n    at async DatabaseConnections.connectMongoDB (/Users/admin/Documents/livo/backend/sync_server/src/config/database.ts:31:7)"}
+{"timestamp":"2025-07-13T18:04:40.787Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:04:40.788Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:04:40.789Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["cities"]}
+{"timestamp":"2025-07-13T18:05:10.804Z","level":"error","message":"Failed to connect to MongoDB: getaddrinfo ENOTFOUND mongo-ss-0.mongo-svc","service":"sync-service","errorLabelSet":{},"reason":{"type":"ReplicaSetNoPrimary","servers":{"mongo-ss-0.mongo-svc:27017":{"address":"mongo-ss-0.mongo-svc:27017","type":"Unknown","hosts":[],"passives":[],"arbiters":[],"tags":{},"minWireVersion":0,"maxWireVersion":0,"roundTripTime":-1,"minRoundTripTime":0,"lastUpdateTime":1410065093,"lastWriteDate":0,"error":{"errorLabelSet":{},"beforeHandshake":false},"topologyVersion":null,"setName":null,"setVersion":null,"electionId":null,"logicalSessionTimeoutMinutes":null,"maxMessageSizeBytes":null,"maxWriteBatchSize":null,"maxBsonObjectSize":null,"primary":null,"me":null,"$clusterTime":null,"iscryptd":false},"mongo-ss-1.mongo-svc:27017":{"address":"mongo-ss-1.mongo-svc:27017","type":"Unknown","hosts":[],"passives":[],"arbiters":[],"tags":{},"minWireVersion":0,"maxWireVersion":0,"roundTripTime":-1,"minRoundTripTime":0,"lastUpdateTime":1410065097,"lastWriteDate":0,"error":{"errorLabelSet":{},"beforeHandshake":false},"topologyVersion":null,"setName":null,"setVersion":null,"electionId":null,"logicalSessionTimeoutMinutes":null,"maxMessageSizeBytes":null,"maxWriteBatchSize":null,"maxBsonObjectSize":null,"primary":null,"me":null,"$clusterTime":null,"iscryptd":false},"mongo-ss-2.mongo-svc:27017":{"address":"mongo-ss-2.mongo-svc:27017","type":"Unknown","hosts":[],"passives":[],"arbiters":[],"tags":{},"minWireVersion":0,"maxWireVersion":0,"roundTripTime":-1,"minRoundTripTime":0,"lastUpdateTime":1410065098,"lastWriteDate":0,"error":{"errorLabelSet":{},"beforeHandshake":false},"topologyVersion":null,"setName":null,"setVersion":null,"electionId":null,"logicalSessionTimeoutMinutes":null,"maxMessageSizeBytes":null,"maxWriteBatchSize":null,"maxBsonObjectSize":null,"primary":null,"me":null,"$clusterTime":null,"iscryptd":false}},"stale":false,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"setName":"mongors","maxElectionId":{"$oid":"7fffffff0000000000000328"},"maxSetVersion":1,"commonWireVersion":0,"logicalSessionTimeoutMinutes":null},"stack":"MongoServerSelectionError: getaddrinfo ENOTFOUND mongo-ss-0.mongo-svc\n    at Topology.selectServer (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:634:30)\n    at runNextTicks (node:internal/process/task_queues:60:5)\n    at listOnTimeout (node:internal/timers:538:9)\n    at processTimers (node:internal/timers:512:7)\n    at async Topology._connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:468:22)\n    at async Topology.connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/sdam/topology.ts:405:7)\n    at async topologyConnect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:638:9)\n    at async MongoClient._connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:650:7)\n    at async MongoClient.connect (/Users/admin/Documents/livo/backend/sync_server/node_modules/mongodb/src/mongo_client.ts:562:7)\n    at async DatabaseConnections.connectMongoDB (/Users/admin/Documents/livo/backend/sync_server/src/config/database.ts:31:7)","cause":{"errorLabelSet":{},"beforeHandshake":false}}
+{"timestamp":"2025-07-13T18:07:46.095Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:46.096Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:46.096Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["cities"]}
+{"timestamp":"2025-07-13T18:07:46.585Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:47.768Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:48.983Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:49.542Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:49.543Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:50.132Z","level":"error","message":"Failed to get all sync states: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-13T18:07:50.133Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:50.135Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-13T18:07:50.135Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:54.158Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:54.159Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:54.160Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["cities"]}
+{"timestamp":"2025-07-13T18:08:54.637Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.260Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.632Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.811Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.811Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.812Z","level":"info","message":"Starting sync for collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.813Z","level":"info","message":"Syncing single collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:55.813Z","level":"info","message":"Starting sync for collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:56.015Z","level":"error","message":"Failed to get last sync timestamp for cities: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-13T18:08:56.017Z","level":"info","message":"Last sync timestamp for cities: 2025-07-12T18:08:56.016Z","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:56.175Z","level":"info","message":"Found 0 documents to sync for cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:56.176Z","level":"info","message":"Collection cities synced successfully","service":"sync-service","recordsProcessed":0,"recordsSynced":0,"duration":363}
+{"timestamp":"2025-07-13T18:08:56.176Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:56.179Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-13T18:08:56.179Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:10.532Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:10.533Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:10.533Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":365,"enabledCollections":["cities"]}
+{"timestamp":"2025-07-13T18:25:11.006Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:11.632Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:12.507Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.010Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.011Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.011Z","level":"info","message":"Starting sync for collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.012Z","level":"info","message":"Syncing single collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.013Z","level":"info","message":"Starting sync for collection: cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.198Z","level":"error","message":"Failed to get last sync timestamp for cities: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-13T18:25:13.199Z","level":"info","message":"Last sync timestamp for cities: 2025-07-12T18:25:13.199Z","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.388Z","level":"info","message":"Found 0 documents to sync for cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.388Z","level":"info","message":"Collection cities synced successfully","service":"sync-service","recordsProcessed":0,"recordsSynced":0,"duration":375}
+{"timestamp":"2025-07-13T18:25:13.389Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.394Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-13T18:25:13.394Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:20.041Z","level":"info","message":"🚀 Starting cities sync test...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:20.599Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:20.619Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:21.526Z","level":"info","message":"Found 482 cities in MongoDB","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:21.528Z","level":"info","message":"Successfully transformed 482 cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:21.899Z","level":"error","message":"Failed to insert cities into Supabase: column \"id\" does not exist","service":"sync-service","code":"42703","details":null,"hint":null}
+{"timestamp":"2025-07-13T18:26:21.902Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:53.997Z","level":"info","message":"🚀 Starting cities sync test...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:54.474Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:54.494Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:55.546Z","level":"info","message":"Found 482 cities in MongoDB","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:55.548Z","level":"info","message":"Successfully transformed 482 cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:26:56.397Z","level":"error","message":"Failed to insert cities into Supabase: Could not find the 'id' column of 'cities' in the schema cache","service":"sync-service","code":"PGRST204","details":null,"hint":null}
+{"timestamp":"2025-07-13T18:26:56.400Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:07.626Z","level":"info","message":"🚀 Starting cities sync test...","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:08.105Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:08.121Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:08.923Z","level":"info","message":"Found 482 cities in MongoDB","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:08.925Z","level":"info","message":"Successfully transformed 482 cities","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:09.658Z","level":"info","message":"✅ Successfully synced 482 cities to Supabase","service":"sync-service"}
+{"timestamp":"2025-07-13T18:28:09.663Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:15.997Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:15.998Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:15.999Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":3650,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T18:05:16.487Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:17.173Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.220Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.983Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.984Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.985Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.986Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:19.987Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:20.706Z","level":"error","message":"Failed to get last sync timestamp for users: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:05:20.710Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T18:05:20.707Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:20.889Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:21.770Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":0,"duration":879}
+{"timestamp":"2025-07-14T18:05:22.508Z","level":"error","message":"Failed to update sync state for users:","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:22.508Z","level":"error","message":"Failed to sync collection users: [object Object]","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:22.508Z","level":"error","message":"Collection users sync failed","service":"sync-service","errors":["Supabase upsert error: Could not find the 'id' column of 'users' in the schema cache","Failed to sync collection users: [object Object]"]}
+{"timestamp":"2025-07-14T18:05:22.509Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:22.513Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:05:22.513Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:26.832Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:26.834Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:26.834Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":3650,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T18:06:27.292Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:27.906Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:28.970Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:29.693Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:29.693Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:29.693Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:29.694Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:29.694Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:30.350Z","level":"error","message":"Failed to get last sync timestamp for users: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:06:30.351Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T18:06:30.350Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:30.505Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:31.369Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":0,"duration":863}
+{"timestamp":"2025-07-14T18:06:32.133Z","level":"error","message":"Failed to update sync state for users:","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:32.134Z","level":"error","message":"Failed to sync collection users: [object Object]","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:32.134Z","level":"error","message":"Collection users sync failed","service":"sync-service","errors":["Supabase upsert error: column \"id\" does not exist","Failed to sync collection users: [object Object]"]}
+{"timestamp":"2025-07-14T18:06:32.134Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:32.138Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:06:32.138Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:16.255Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:16.256Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:16.257Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":3650,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T18:07:16.897Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:18.134Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:19.503Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.137Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.138Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.139Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.140Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.141Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:20.834Z","level":"error","message":"Failed to get last sync timestamp for users: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:07:20.834Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T18:07:20.834Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:21.027Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:21.921Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":4,"duration":893}
+{"timestamp":"2025-07-14T18:07:22.352Z","level":"error","message":"Failed to update sync state for users:","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:22.352Z","level":"error","message":"Failed to sync collection users: [object Object]","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:22.352Z","level":"error","message":"Collection users sync failed","service":"sync-service","errors":["Failed to sync collection users: [object Object]"]}
+{"timestamp":"2025-07-14T18:07:22.353Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:22.355Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:07:22.355Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:07.814Z","level":"info","message":"🚀 Starting users sync test...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:08.318Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:08.333Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:08.993Z","level":"info","message":"Found 4256 users in MongoDB","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:08.993Z","level":"info","message":"Processing batch: 1 to 100 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:11.607Z","level":"error","message":"Failed to insert batch into Supabase: invalid input value for enum user_role: \"admin\"","service":"sync-service","code":"22P02","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:10:11.708Z","level":"info","message":"Processing batch: 101 to 200 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:12.802Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usjlk206, Oujda, null, $2a$10$kZcErP6RBDx3e0bOYeiTGeZbnM6DtjC.eEx44MeOok4hFPO17nFKq, 0600000048, null, production/profile_images/img-auto-usjlk206-1654610767447, deliverer, t, f, f, FA123456, null, f, null, null, 2022-06-07 14:06:07.438+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:12.904Z","level":"info","message":"Processing batch: 201 to 300 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:13.922Z","level":"error","message":"Failed to insert batch into Supabase: invalid input value for enum user_role: \"admin\"","service":"sync-service","code":"22P02","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:10:14.024Z","level":"info","message":"Processing batch: 301 to 400 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:15.306Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (uslui013, mohammed ramasseur, null, $2a$10$PIh9fF7YEr4VQlNvAwQuMOxGJ43JhagD3gnuZGhTxUl.X/kOVZInq, 0700522553, null, production/profile_images/img-auto-uslui013-1658229166317, deliverer, f, f, f, BH489104, null, f, null, null, 2022-07-19 11:12:46.313+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:15.408Z","level":"info","message":"Processing batch: 401 to 500 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:16.492Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usptv263, Khalid, null, $2a$10$evd82aFhsZB1Wr2upvqrpevu0XgsLiN9MiCymb8rPXxvDywrlBTdi, 0668678487, null, production/profile_images/img-auto-usptv263-1662420773222, deliverer, f, f, f, JA199728, null, f, null, null, 2022-09-05 23:32:53.221+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:16.594Z","level":"info","message":"Processing batch: 501 to 600 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:17.759Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usbsb669, Noureddine EL GAREH, parapharmacie.aouzal@gmail.com, $2a$10$DUP45E2QS.NjxbuzO4BAsOGkaa6HRNTgI5qe3ZEzVzLki5UyfTT/K, 0663418837, null, production/profile_images/img-auto-usbsb669-1665077132804, client, t, f, t, J445268, production/government_images/img-1665077485508-usbsb669, t, null, null, 2022-10-06 17:25:07.322+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:17.859Z","level":"info","message":"Processing batch: 601 to 700 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:18.896Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usoti300, Doaa azoud, null, $2a$10$aXSBnmoPLQy5ye8HbA93v.PBluud8xs0PJ9Pf94VZyXJPookOoIfa, 0629820209, null, production/profile_images/img-auto-usoti300-1667469223373, client, t, f, f, null, null, t, null, null, 2022-11-03 09:53:26.536+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:18.997Z","level":"info","message":"Processing batch: 701 to 800 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:19.597Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usmbn926, lahcen bendalahcen, lahcen.mtzon@gmail.com, $2a$10$AiN47J5MeBnt5E4N2Mpz.Od15hmTVsCSUlTj.vRxFAbn7871wYqM2, 0659300010, null, production/profile_images/img-auto-usmbn926-1670320820484, client, t, f, f, JE306979, production/government_images/img-1670321092635-usmbn926, t, null, null, 2022-12-06 10:00:04.586+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:19.699Z","level":"info","message":"Processing batch: 801 to 900 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:20.835Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usjel414, bilal talaa, null, $2a$10$1HI016svwPd5X/GMAaV6Zu4No63/havXJ4/rCZom20NrTLCUaXTS6, 0699772715, null, production/profile_images/img-auto-usjel414-1673140544275, client, t, f, f, null, null, t, null, null, 2023-01-08 01:15:23.873+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:20.937Z","level":"info","message":"Processing batch: 901 to 1000 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:21.557Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usaww698, jamal chrourou, null, $2a$10$Y3L5UGJXo9htRzmxYNe6Oe36Gz59D014XNIj6c5FDyMFP4f/95YD2, 0694987142, null, production/profile_images/img-1674648578512-usvyf093, deliverer, f, f, f, EE94865, null, f, null, null, 2023-01-25 12:09:44.241+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:21.658Z","level":"info","message":"Processing batch: 1001 to 1100 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:22.692Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usjdqcw06895, Salah Eddine Naciri, itssalaheddinenaciri@gmail.com, $2a$10$zdzO4F1tv.m8QGvevdRVFuDosBGSjf1HBUpy.eiAL03wAup2Zp0z2, 0708840586, null, production/profile_images/img-auto-usjdqcw06895-1678049989620, client, t, f, f, GI2630, production/government_images/img-1678099218983-usjdqcw06895, t, null, null, 2023-03-05 20:59:24.54+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:22.793Z","level":"info","message":"Processing batch: 1101 to 1200 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:23.828Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (ustobrm88508, Mohammed kabli, null, $2a$10$5lXTfZBVvLHwPPi75t7kh.BmDI/Clv27gT8KGv9RV2m2e6DrjVHua, 0691138290, null, production/profile_images/img-auto-ustobrm88508-1681133017817, deliverer, f, f, f, BB82535, production/government_images/img-1681133007122-uspvc312, f, null, null, 2023-04-10 13:23:37.811+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:23.929Z","level":"info","message":"Processing batch: 1201 to 1300 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:24.614Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usifevn88203, AMIN EL BELAIZI, amazighshop31@gmail.com, $2a$10$AfTNFwrRkB2Qe3jmPCeC9OMaXSNNpx28EmJ9ZMb23g.9FsQvz9VOS, 0623691828, null, production/profile_images/img-auto-usifevn88203-1685199529052, client, t, f, t, D887588, null, t, null, null, 2023-05-27 14:58:11.969+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:24.715Z","level":"info","message":"Processing batch: 1301 to 1400 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:25.768Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usaugwi09501, Charaf chaouki, null, $2a$10$y/q6adP/1f59orhP4EoLE.z.WlVCr2YMa1UNdqYXfQWE0BAH5lQny, 0694123146, null, production/profile_images/img-auto-usaugwi09501-1689090363079, client, t, f, f, null, null, t, null, null, 2023-07-11 15:45:48.417+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:25.870Z","level":"info","message":"Processing batch: 1401 to 1500 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:26.569Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usimreg30550, fadwa el jarjini, jarjinifadwa@gmail.com, $2a$10$f7z0/74CkZwWvaB4hi0e7esVR1Xmw0jTwuylh8ta1QwQS.244OxQ., 0601934439, null, production/profile_images/img-auto-usimreg30550-1693217655519, client, t, f, t, BK676668, null, t, null, null, 2023-08-28 10:14:02.493+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:26.669Z","level":"info","message":"Processing batch: 1501 to 1600 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:27.284Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (uswenqt63593, Nissrin abbousik, null, $2a$10$egsx82K1LmpI8mBvbzBez.HhGvMxb3bhoRxGshObu4ppuTEFKIk/e, 0696612742, null, production/profile_images/img-auto-uswenqt63593-1696965465634, client, t, f, f, null, null, t, null, null, 2023-10-10 19:17:25.733+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:27.386Z","level":"info","message":"Processing batch: 1601 to 1700 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:28.460Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (usxnwlv03404, Ayoub elouinat, null, $2a$10$hcHmq/bY/KLGNGr7XGHuZeKF/alc3UiDO5NMkIcxkfQLOoVTdrDja, 0766536643, null, production/profile_images/img-auto-usxnwlv03404-1699439993286, client, f, f, f, null, null, t, null, null, 2023-11-08 00:29:10.1+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:28.561Z","level":"info","message":"Processing batch: 1701 to 1800 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:29.603Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (ushjtya65834, Maimouni khalid, khalid29072002@gmail.com, $2a$10$fMF.3.NaspMQ10WKigbsQO2rpfQhoGaFF3BCK4EGw76ig2LNnHI6C, 0601895841, null, production/profile_images/img-auto-ushjtya65834-1701551887279, client, f, f, f, F682943, production/government_images/img-1701552660212-ushjtya65834, t, null, null, 2023-12-02 21:17:55.837+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:29.704Z","level":"info","message":"Processing batch: 1801 to 1900 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:30.291Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (ushsujw62466, amine mechkoure, null, $2a$10$imd2yeUpfpt8w1mpWrigvuH7RRVDyZtsVqIJJYplCptdTXestkgTC, 0607860301, null, production/profile_images/img-auto-ushsujw62466-1703758394359, deliverer, f, f, f, BW37196, null, f, null, null, 2023-12-28 10:13:14.356+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:30.392Z","level":"info","message":"Processing batch: 1901 to 2000 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:31.520Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (ustbbmf18168, 0625552737, null, $2a$10$uObGnaLNTpazT9Fcbk/jZ.qLCZkl5/OkXt.MiGn6S3rY4FuKmI7YG, 0625552737, null, production/profile_images/img-auto-ustbbmf18168-1703937390907, client, t, f, f, null, null, t, null, null, 2023-12-30 11:56:21.714+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:31.621Z","level":"info","message":"Processing batch: 2001 to 2100 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:32.908Z","level":"error","message":"Failed to insert batch into Supabase: null value in column \"events\" of relation \"users\" violates not-null constraint","service":"sync-service","code":"23502","details":"Failing row contains (uspfhnq42544, khtg, null, $2a$10$.8pJ1xzpnzb.vEQcMrzesuPJhTNObN7Tgt83IbrxjZXv7qyYbgb2., 0600009090, null, production/profile_images/img-auto-uspfhnq42544-1704818140066, deliverer, f, f, f, BH9989, null, f, null, null, 2024-01-09 16:35:40.06+00, null, null).","hint":null}
+{"timestamp":"2025-07-14T18:10:33.009Z","level":"info","message":"Processing batch: 2101 to 2200 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:37.785Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waeuj529) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:37.887Z","level":"info","message":"Processing batch: 2201 to 2300 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:41.299Z","level":"error","message":"Failed to insert batch into Supabase: invalid input value for enum user_role: \"payman\"","service":"sync-service","code":"22P02","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:10:41.401Z","level":"info","message":"Processing batch: 2301 to 2400 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:43.017Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waiqxbw80856) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:43.119Z","level":"info","message":"Processing batch: 2401 to 2500 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:45.720Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wareetd40696) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:45.822Z","level":"info","message":"Processing batch: 2501 to 2600 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:47.853Z","level":"error","message":"Failed to insert batch into Supabase: invalid input value for enum user_role: \"tenant\"","service":"sync-service","code":"22P02","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:10:47.954Z","level":"info","message":"Processing batch: 2601 to 2700 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:49.165Z","level":"info","message":"✅ Synced batch: 100 users (Total synced: 100)","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:49.265Z","level":"info","message":"Processing batch: 2701 to 2800 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:50.834Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waasfac59464) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:50.935Z","level":"info","message":"Processing batch: 2801 to 2900 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:52.409Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wamvhun65030) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:52.511Z","level":"info","message":"Processing batch: 2901 to 3000 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:53.992Z","level":"info","message":"✅ Synced batch: 100 users (Total synced: 200)","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:54.094Z","level":"info","message":"Processing batch: 3001 to 3100 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:55.036Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(watkhjf93085) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:55.139Z","level":"info","message":"Processing batch: 3101 to 3200 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:10:57.500Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wauxqsh14106) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:10:57.602Z","level":"info","message":"Processing batch: 3201 to 3300 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:00.472Z","level":"info","message":"✅ Synced batch: 100 users (Total synced: 300)","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:00.574Z","level":"info","message":"Processing batch: 3301 to 3400 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:01.803Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wakgzmm92140) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:01.906Z","level":"info","message":"Processing batch: 3401 to 3500 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:03.147Z","level":"info","message":"✅ Synced batch: 100 users (Total synced: 400)","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:03.249Z","level":"info","message":"Processing batch: 3501 to 3600 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:04.602Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wapzdqi38153) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:04.703Z","level":"info","message":"Processing batch: 3601 to 3700 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:05.751Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wathwky24969) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:05.853Z","level":"info","message":"Processing batch: 3701 to 3800 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:07.635Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(watufbz49055) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:07.736Z","level":"info","message":"Processing batch: 3801 to 3900 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:09.009Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waeuj529) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:09.111Z","level":"info","message":"Processing batch: 3901 to 4000 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:10.017Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wafajyn98159) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:10.119Z","level":"info","message":"Processing batch: 4001 to 4100 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:11.227Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waeuj529) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:11.329Z","level":"info","message":"Processing batch: 4101 to 4200 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:12.144Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(wakgzmm92140) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:12.247Z","level":"info","message":"Processing batch: 4201 to 4256 of 4256","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:12.843Z","level":"error","message":"Failed to insert batch into Supabase: insert or update on table \"users\" violates foreign key constraint \"users_warehouse_id_fkey\"","service":"sync-service","code":"23503","details":"Key (warehouse_id)=(waeuj529) is not present in table \"warehouses\".","hint":null}
+{"timestamp":"2025-07-14T18:11:12.944Z","level":"info","message":"🎉 Sync completed! Synced 400 out of 4256 users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:11:12.952Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:36.975Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:36.977Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:36.977Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1500,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T18:15:37.431Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:38.040Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:39.603Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.286Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.287Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.287Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.289Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.289Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:40.941Z","level":"error","message":"Failed to get last sync timestamp for users: relation \"public.sync_state\" does not exist","service":"sync-service","code":"42P01","details":null,"hint":null}
+{"timestamp":"2025-07-14T18:15:40.943Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T18:15:40.942Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:41.103Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:42.094Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":4,"duration":990}
+{"timestamp":"2025-07-14T18:15:42.829Z","level":"error","message":"Failed to update sync state for users:","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:42.829Z","level":"error","message":"Failed to sync collection users: [object Object]","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:42.829Z","level":"error","message":"Collection users sync failed","service":"sync-service","errors":["Failed to sync collection users: [object Object]"]}
+{"timestamp":"2025-07-14T18:15:42.830Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:42.831Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:15:42.831Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:47.711Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:47.713Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:47.714Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T18:25:48.191Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:48.806Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.236Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.984Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.984Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.985Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.986Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:50.987Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:51.641Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T18:25:51.640Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:51.800Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:52.699Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":4,"duration":898}
+{"timestamp":"2025-07-14T18:25:53.470Z","level":"info","message":"Updated sync state for users","service":"sync-service","lastSyncTimestamp":"2025-07-14T18:25:52.800Z","totalSynced":4,"lastSyncId":"uslmalk12426"}
+{"timestamp":"2025-07-14T18:25:53.471Z","level":"info","message":"Completed sync for users","service":"sync-service","recordsProcessed":4,"recordsSynced":4,"errors":0,"duration":2483}
+{"timestamp":"2025-07-14T18:25:53.471Z","level":"info","message":"Collection users synced successfully","service":"sync-service","recordsProcessed":4,"recordsSynced":4,"duration":2483}
+{"timestamp":"2025-07-14T18:25:53.471Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:53.474Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:25:53.474Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:07.506Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:07.508Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:07.508Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["orders"]}
+{"timestamp":"2025-07-14T18:47:07.987Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:08.605Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.040Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.658Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.658Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.659Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.659Z","level":"info","message":"Syncing single collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:10.660Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:11.362Z","level":"info","message":"Last sync timestamp for orders: 2025-07-13T18:47:11.361Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:14.909Z","level":"info","message":"Found 717 documents to sync for orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:20.526Z","level":"info","message":"Synced batch for orders","service":"sync-service","processed":717,"total":717,"synced":0,"duration":5617}
+{"timestamp":"2025-07-14T18:47:20.958Z","level":"info","message":"Updated sync state for orders","service":"sync-service","lastSyncTimestamp":"2025-07-14T18:47:20.627Z","totalSynced":0,"lastSyncId":"orzzjxm81183"}
+{"timestamp":"2025-07-14T18:47:20.958Z","level":"info","message":"Completed sync for orders","service":"sync-service","recordsProcessed":717,"recordsSynced":0,"errors":1,"duration":10298}
+{"timestamp":"2025-07-14T18:47:20.958Z","level":"error","message":"Collection orders sync failed","service":"sync-service","errors":["Supabase upsert error: column \"_id\" does not exist"]}
+{"timestamp":"2025-07-14T18:47:20.958Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:20.961Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:47:20.961Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:03.895Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:03.897Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:03.897Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["orders"]}
+{"timestamp":"2025-07-14T18:48:04.365Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:04.960Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:05.948Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:06.589Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:06.590Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:06.590Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:06.591Z","level":"info","message":"Syncing single collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:06.591Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:07.252Z","level":"info","message":"Last sync timestamp for orders: 2025-07-14T18:47:20.627Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:07.703Z","level":"info","message":"Found 0 documents to sync for orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:07.704Z","level":"info","message":"Collection orders synced successfully","service":"sync-service","recordsProcessed":0,"recordsSynced":0,"duration":1112}
+{"timestamp":"2025-07-14T18:48:07.704Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:07.707Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:48:07.707Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:46.680Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:46.682Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:46.682Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["orders"]}
+{"timestamp":"2025-07-14T18:50:47.148Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:47.751Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.179Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.884Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.885Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.885Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.886Z","level":"info","message":"Syncing single collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:49.887Z","level":"info","message":"Starting sync for collection: orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:50.558Z","level":"info","message":"Last sync timestamp for orders: 2025-07-13T18:50:50.557Z","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:50.959Z","level":"info","message":"Found 717 documents to sync for orders","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:59.242Z","level":"info","message":"Synced batch for orders","service":"sync-service","processed":717,"total":717,"synced":717,"duration":8283}
+{"timestamp":"2025-07-14T18:50:59.674Z","level":"info","message":"Updated sync state for orders","service":"sync-service","lastSyncTimestamp":"2025-07-14T18:50:59.343Z","totalSynced":717,"lastSyncId":"orzzjxm81183"}
+{"timestamp":"2025-07-14T18:50:59.675Z","level":"info","message":"Completed sync for orders","service":"sync-service","recordsProcessed":717,"recordsSynced":717,"errors":0,"duration":9788}
+{"timestamp":"2025-07-14T18:50:59.676Z","level":"info","message":"Collection orders synced successfully","service":"sync-service","recordsProcessed":717,"recordsSynced":717,"duration":9788}
+{"timestamp":"2025-07-14T18:50:59.676Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:59.680Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T18:50:59.681Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:27.387Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:27.389Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:27.389Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T19:09:27.848Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:28.446Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:29.930Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:30.649Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:30.649Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:30.650Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:30.651Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:30.652Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:31.367Z","level":"info","message":"Last sync timestamp for users: 2025-07-14T18:25:52.800Z","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:31.531Z","level":"info","message":"Found 0 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:31.532Z","level":"info","message":"Collection users synced successfully","service":"sync-service","recordsProcessed":0,"recordsSynced":0,"duration":879}
+{"timestamp":"2025-07-14T19:09:31.532Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:31.536Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T19:09:31.536Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:08.252Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:08.254Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:08.254Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["users"]}
+{"timestamp":"2025-07-14T19:10:09.009Z","level":"info","message":"MongoDB connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:10.750Z","level":"info","message":"MongoDB connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:11.779Z","level":"info","message":"Supabase connection test successful","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:12.603Z","level":"info","message":"Sync orchestrator initialized","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:12.603Z","level":"info","message":"Sync service initialized successfully","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:12.604Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:12.604Z","level":"info","message":"Syncing single collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:12.605Z","level":"info","message":"Starting sync for collection: users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:13.357Z","level":"info","message":"Last sync timestamp for users: 2025-07-13T19:10:13.356Z","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:13.797Z","level":"info","message":"Found 4 documents to sync for users","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:14.697Z","level":"info","message":"Synced batch for users","service":"sync-service","processed":4,"total":4,"synced":4,"duration":899}
+{"timestamp":"2025-07-14T19:10:15.521Z","level":"info","message":"Updated sync state for users","service":"sync-service","lastSyncTimestamp":"2025-07-14T19:10:14.799Z","totalSynced":4,"lastSyncId":"uslmalk12426"}
+{"timestamp":"2025-07-14T19:10:15.522Z","level":"info","message":"Completed sync for users","service":"sync-service","recordsProcessed":4,"recordsSynced":4,"errors":0,"duration":2917}
+{"timestamp":"2025-07-14T19:10:15.523Z","level":"info","message":"Collection users synced successfully","service":"sync-service","recordsProcessed":4,"recordsSynced":4,"duration":2917}
+{"timestamp":"2025-07-14T19:10:15.524Z","level":"info","message":"Shutting down sync service...","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:15.528Z","level":"info","message":"MongoDB connection closed","service":"sync-service"}
+{"timestamp":"2025-07-14T19:10:15.528Z","level":"info","message":"Sync service shutdown complete","service":"sync-service"}
+{"timestamp":"2025-07-20T11:30:02.833Z","level":"info","message":"Supabase connected successfully","service":"sync-service"}
+{"timestamp":"2025-07-20T11:30:02.834Z","level":"info","message":"Initializing sync service...","service":"sync-service"}
+{"timestamp":"2025-07-20T11:30:02.835Z","level":"info","message":"Configuration validated successfully","service":"sync-service","batchSize":1000,"maxRetries":3,"daysToSync":1,"enabledCollections":["users","orders","items","products","transfers","pickups","containers","warehouses","clients","cities","countries","adminpayments","apikeys","automessages","autosms","banners","cycles","events","fees","incidents","messages","notifications","payments","purges","referrerstats","runs","snapshots","supportcategories","systemevents","tenants","tickets","visits"]}

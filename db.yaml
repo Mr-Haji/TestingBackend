@@ -1,0 +1,49 @@
+version: "3"
+services:
+  ########################
+  redis_livo:
+    # image: quay.io/mohamedf0/redis-aof
+    image: docker.io/redis
+    container_name: redis_livo
+    # volumes:
+    #   - ../livo-cache:/data
+    ports:
+      - "6379:6379"
+    # logging:
+    #   driver: none
+  ########################
+  mongo_livo:
+    container_name: mongo_livo
+    # image: quay.io/mohamedf0/mongo-single-rs:1.0
+    image: mongo
+    command: ["--replSet", "rs0"]
+    volumes:
+      # - ../livo-database:/persistance
+      - ../database:/data/db
+    ports:
+      - "27017:27017"
+    # logging:
+    #   driver: none
+  ########################
+  rabbit_livo:
+    container_name: rabbit_livo
+    image: docker.io/rabbitmq
+    # volumes:
+    #   - ../livo-queue:/var/lib/rabbitmq
+    ports:
+      - "5672:5672"
+    # logging:
+    #   driver: none
+  ########################
+  print_livo:
+    container_name: print_livo
+    image: print-server
+    ports:
+      - "10000:8080"
+    cap_add:
+      - SYS_ADMIN
+    env_file:
+      - ./.env
+
+    # logging:
+    #   driver: none

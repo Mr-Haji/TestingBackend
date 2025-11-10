@@ -1,0 +1,32 @@
+node_modules
+build
+dist
+.env*
+logs
+test
+*.log
+
+# Development files
+.git
+.gitignore
+README.md
+*.md
+
+# Test files
+src/test-*.ts
+src/**/*.test.ts
+src/**/*.spec.ts
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kubernetes files (not needed in container)
+k8s-*.yaml
+deploy-k8s.sh

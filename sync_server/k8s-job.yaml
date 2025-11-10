@@ -1,0 +1,208 @@
+---
+# Apply ConfigMap first
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sync-config
+  namespace: production
+  labels:
+    app: sync-server
+    component: config
+data:
+  # Sync Configuration (from your .env file)
+  sync-enabled-collections: "automessages,cities,containers,items,orders,pickups,products,supportcategories,tickets,transfers,users,purges,adminpayments"
+  sync-batch-size: "1000"
+  sync-max-retries: "3"
+  sync-retry-delay-ms: "5000"
+  sync-interval-hours: "24"
+  sync-days-to-sync: "1"
+  log-level: "info"
+  enable-cron: "true"
+  cron-schedule: "0 */6 * * *"
+
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: sync-job
+  namespace: production
+  labels:
+    app: sync-server
+    component: data-sync
+spec:
+  # Job will be cleaned up automatically after completion
+  ttlSecondsAfterFinished: 3600  # 1 hour
+  backoffLimit: 3  # Retry up to 3 times on failure
+  template:
+    metadata:
+      labels:
+        app: sync-server
+        component: data-sync
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: sync-container
+        image: ghcr.io/zak12395/sync-server:production-upstream
+        imagePullPolicy: Always
+        command: ["/app/entrypoint.sh"]
+        args: ["sync"]  # Run full sync by default
+        env:
+        - name: NODE_ENV
+          value: "production"
+        - name: MONGO_URI
+          valueFrom:
+            secretKeyRef:
+              name: sync-secrets
+              key: mongo-uri
+        - name: SUPABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: sync-secrets
+              key: supabase-url
+        - name: SUPABASE_SERVICE_ROLE_KEY
+          valueFrom:
+            secretKeyRef:
+              name: sync-secrets
+              key: supabase-service-role-key
+        - name: SYNC_ENABLED_COLLECTIONS
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-enabled-collections
+        - name: SYNC_BATCH_SIZE
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-batch-size
+        - name: SYNC_MAX_RETRIES
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-max-retries
+        - name: SYNC_DAYS_TO_SYNC
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-days-to-sync
+        - name: LOG_LEVEL
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: log-level
+        - name: SYNC_RETRY_DELAY_MS
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-retry-delay-ms
+        - name: SYNC_INTERVAL_HOURS
+          valueFrom:
+            configMapKeyRef:
+              name: sync-config
+              key: sync-interval-hours
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "250m"
+          limits:
+            memory: "1Gi"
+            cpu: "500m"
+        volumeMounts:
+        - name: sync-logs
+          mountPath: /app/logs
+      volumes:
+      - name: sync-logs
+        emptyDir: {}
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: sync-cronjob
+  namespace: production
+  labels:
+    app: sync-server
+    component: data-sync-cron
+spec:
+  schedule: "0 4 * * *"  # Daily at 4 AM
+  jobTemplate:
+    spec:
+      ttlSecondsAfterFinished: 3600
+      backoffLimit: 3
+      template:
+        metadata:
+          labels:
+            app: sync-server
+            component: data-sync-cron
+        spec:
+          restartPolicy: Never
+          containers:
+          - name: sync-container
+            image: ghcr.io/zak12395/sync-server:production-upstream
+            imagePullPolicy: Always
+            command: ["/app/entrypoint.sh"]
+            args: ["sync"]
+            env:
+            - name: NODE_ENV
+              value: "production"
+            - name: MONGO_URI
+              valueFrom:
+                secretKeyRef:
+                  name: sync-secrets
+                  key: mongo-uri
+            - name: SUPABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: sync-secrets
+                  key: supabase-url
+            - name: SUPABASE_SERVICE_ROLE_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: sync-secrets
+                  key: supabase-service-role-key
+            - name: SYNC_ENABLED_COLLECTIONS
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-enabled-collections
+            - name: SYNC_BATCH_SIZE
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-batch-size
+            - name: SYNC_MAX_RETRIES
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-max-retries
+            - name: SYNC_DAYS_TO_SYNC
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-days-to-sync
+            - name: LOG_LEVEL
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: log-level
+            - name: SYNC_RETRY_DELAY_MS
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-retry-delay-ms
+            - name: SYNC_INTERVAL_HOURS
+              valueFrom:
+                configMapKeyRef:
+                  name: sync-config
+                  key: sync-interval-hours
+            resources:
+              requests:
+                memory: "512Mi"
+                cpu: "250m"
+              limits:
+                memory: "1Gi"
+                cpu: "500m"
+            volumeMounts:
+            - name: sync-logs
+              mountPath: /app/logs
+          volumes:
+          - name: sync-logs
+            emptyDir: {}

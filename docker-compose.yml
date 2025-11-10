@@ -1,0 +1,128 @@
+# version: "3"
+services:
+  ########################
+  redis_livo:
+    build: ./redis
+    image: redis-aof
+    container_name: redis_livo
+    volumes:
+      - ../livo-cache:/data
+    ports:
+      - "6379:6379"
+    logging:
+      driver: none
+  ########################
+  mongo_livo:
+    container_name: mongo_livo
+    image: quay.io/mohamedf0/mongo-single-rs:1.0
+    volumes:
+      - ../livo-database:/persistance
+    ports:
+      - "27017:27017"
+    logging:
+      driver: none
+  ########################
+  api_livo:
+    build: ./api_server
+    image: api_livo_img
+    container_name: api_livo
+    volumes:
+      - ../livo_data:/livo_data
+    ports:
+      - "4000:8080"
+    environment:
+      - MONGO_URI=mongodb://mongo_livo:27017/livo
+      - REDIS_HOST=redis_livo
+      - BIND_PORT=4000
+      - IMAGE_SERVICE=img_livo
+      - EFFECTS_SERVICE=effects_livo
+    env_file:
+      - ./.env
+    depends_on:
+      - mongo_livo
+      - redis_livo
+      - img_livo
+      - effects_livo
+    # logging:
+    #   driver: none
+  ########################
+  ws_livo:
+    build: ./ws_server
+    image: ws_livo_img
+    container_name: ws_livo
+    volumes:
+      - ../livo_data:/livo_data
+    ports:
+      - "2000:8080"
+    environment:
+      - MONGO_URI=mongodb://mongo_livo:27017/livo
+      - REDIS_HOST=redis_livo
+      - BIND_PORT=2000
+      - DEBUG=*
+    env_file:
+      - ./.env
+    depends_on:
+      - mongo_livo
+      - redis_livo
+    # logging:
+    #   driver: none
+  ########################
+  img_livo:
+    build: ./img_server
+    image: img_livo_img
+    container_name: img_livo
+    volumes:
+      - ../livo_data:/livo_data
+    ports:
+      - "8080:8080"
+    environment:
+      - MONGO_URI=mongodb://mongo_livo:27017/livo
+      - REDIS_HOST=redis_livo
+      - BIND_PORT=8080
+    env_file:
+      - ./.env
+    depends_on:
+      - mongo_livo
+      - redis_livo
+    # logging:
+    #   driver: none
+  ########################
+  jobs_livo:
+    build: ./jobs_server
+    image: jobs_livo_img
+    container_name: jobs_livo
+    volumes:
+      - ../livo_data:/livo_data
+    ports:
+      - "5000:8080"
+    environment:
+      - MONGO_URI=mongodb://mongo_livo:27017/livo
+      - REDIS_HOST=redis_livo
+      - BIND_PORT=5000
+    env_file:
+      - ./.env
+    depends_on:
+      - mongo_livo
+      - redis_livo
+    # logging:
+    #   driver: none
+  ########################
+  effects_livo:
+    build: ./effects_server
+    image: effects_livo_img
+    container_name: effects_livo
+    volumes:
+      - ../livo_data:/livo_data
+    ports:
+      - "6000:8080"
+    environment:
+      - MONGO_URI=mongodb://mongo_livo:27017/livo
+      - REDIS_HOST=redis_livo
+      - BIND_PORT=6000
+    env_file:
+      - ./.env
+    depends_on:
+      - mongo_livo
+      - redis_livo
+    # logging:
+    #   driver: none

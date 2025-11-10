@@ -1,0 +1,6 @@
+{
+    "tabWidth": 2,
+    "arrowParens": "avoid",
+    "quoteProps": "as-needed",
+    "printWidth": 130
+  }
